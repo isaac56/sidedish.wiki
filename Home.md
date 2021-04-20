@@ -1,1 +1,1 @@
-![](https://github.com/isaac56/sidedish/blob/team16/DOCS/Database/Schema.png?raw=true)
+![](https://github.com/isaac56/sidedish/blob/dev/BE/DOCS/Database/Schema.png?raw=true)
